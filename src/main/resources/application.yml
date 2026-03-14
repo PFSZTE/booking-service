@@ -1,0 +1,9 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: booking-service
+
+jwt:
+  secret: ${AUTH_JWT_SECRET:a-string-secret-at-least-256-bits-long}
